@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Russo+One&display=swap');
+
+
+body {
+    background-color: #D3E1F2;
+    font-family: "Roboto", sans-serif;
+} 
+
+img {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+h3 {
+    color: #A694B7;
+    font-family: "Russo One", sans-serif;
+    text-align: center;
+}
+
+#iam {
+    color: #A9A9A9;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+    text-align: center;
+    width: 300px;
+    margin: 20px auto;
+}
+
+table {
+    background-color: #C2DFDF;
+    border: 1px solid #A9A9A9;
+    width: 600px;
+    margin: 20px auto;
+}
+
+td {
+    border: 1px solid #A9A9A9;
+    text-align: center;
+}
+
+#figma {
+    color: #A694B7;
+}
+
+#html {
+    color: #4A707A;
+}
+
+p {
+    text-align: center;
+}
+
+a {
+    display: block;
+    width: 200px;
+    text-decoration: none;
+    margin: 20px auto;
+    text-align: center;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    width: 200px;
+    height: 10px;
+    background-color: #A694B7;
+    border-radius: 7px;
+}
+
+#logo {
+    font-size: 32px;
+}
